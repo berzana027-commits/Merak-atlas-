@@ -14,7 +14,7 @@
   },
   {
     "id": "shorts-002",
-    "at": "2026-12-29T20:00:00+03:00",
+    "at": "2026-12-30T14:00:00+03:00",
     "file": "shorts/short2.mp4",
     "title": "Tek kelime hafızanızı nasıl değiştirir? #Shorts",
     "description": "\"Çarptı\" mı, \"çakıldı\" mı? Sorudaki tek bir kelime, hatırladığımızı değiştirebiliyor.\nKaynak: Loftus, E. F. ve Palmer, J. C. (1974). https://bpb-us-e2.wpmucdn.com/faculty.sites.uci.edu/dist/c/571/files/2024/08/LoftusPalmer_ReconstructionAuto_JVLVB1974.pdf\nGörseller temsilîdir ve yapay zekâ ile üretilmiştir. Seslendirme yapay zekâ ile oluşturulmuştur.\n#Shorts #MerakAtlası #Hafıza #Psikoloji",
@@ -27,7 +27,7 @@
   },
   {
     "id": "shorts-003",
-    "at": "2026-12-30T09:00:00+03:00",
+    "at": "2026-12-30T20:00:00+03:00",
     "file": "shorts/short3.mp4",
     "title": "Tanık emindi, ama yanılıyordu #Shorts",
     "description": "Ronald Cotton, yanlış bir teşhis yüzünden 10 yıldan fazla hapis yattı.\nKaynak: Innocence Project. https://innocenceproject.org/cases/ronald-cotton\nGörseller temsilîdir ve yapay zekâ ile üretilmiştir. Seslendirme yapay zekâ ile oluşturulmuştur.\n#Shorts #MerakAtlası #Hafıza #Psikoloji",
@@ -36,6 +36,48 @@
       "hafıza",
       "psikoloji",
       "beyin"
+    ]
+  },
+  {
+    "id": "shorts-004",
+    "at": "2026-12-31T09:00:00+03:00",
+    "file": "shorts/short4.mp4",
+    "title": "Déjà vu nedir? Beyniniz neyi fark ediyor? #Shorts",
+    "description": "Bu anı daha önce yaşadığınızı mı sanıyorsunuz? Bir açıklama, beynin bir benzerliği fark edip kaynağını hatırlayamaması. Bu tek açıklama değildir.\nSiz en son ne zaman déjà vu yaşadınız?\n\nKaynaklar:\n- Brown, A. S. (2003). A review of the déjà vu experience. Psychological Bulletin, 129(3), 394-413.\n- Cleary, A. M. ve ark. (2012). Familiarity from the configuration of objects in 3-dimensional space and its relation to déjà vu. Consciousness and Cognition, 21(2), 969-975.\n\nSeslendirme yapay zekâ ile üretilmiştir; bazı görseller de yapay zekâ üretimidir.\n\n#Shorts #MerakAtlası",
+    "tags": [
+      "déjà vu",
+      "psikoloji",
+      "hafıza",
+      "beyin",
+      "Merak Atlası"
+    ]
+  },
+  {
+    "id": "shorts-005",
+    "at": "2026-12-31T14:00:00+03:00",
+    "file": "shorts/short5.mp4",
+    "title": "Yeni yıl kararınız tutsun: cümlenizi değiştirin #Shorts",
+    "description": "\"Şekeri bırakacağım\" yerine \"her gün meyve yiyeceğim\" demek fark yaratabilir. Sonuçlar katılımcıların kendi bildirimlerine dayanır.\nSizin kararınız ne?\n\nKaynak:\n- Oscarsson, M., Carlbring, P., Andersson, G., Rozental, A. (2020). A large-scale experiment on New Year's resolutions. PLOS ONE, 15(12), e0234097.\n\nSeslendirme yapay zekâ ile üretilmiştir; bazı görseller de yapay zekâ üretimidir.\n\n#Shorts #MerakAtlası",
+    "tags": [
+      "yeni yıl kararları",
+      "psikoloji",
+      "hedef belirleme",
+      "alışkanlık",
+      "Merak Atlası"
+    ]
+  },
+  {
+    "id": "shorts-006",
+    "at": "2026-12-31T20:00:00+03:00",
+    "file": "shorts/short6.mp4",
+    "title": "Daha uzun acıyı neden seçtiler? Zirve-son kuralı #Shorts",
+    "description": "Bir deneyimi çoğu zaman en yoğun anına ve sonuna göre hatırlıyoruz.\nSiz olsanız hangisini seçerdiniz?\n\nKaynak:\n- Kahneman, D., Fredrickson, B. L., Schreiber, C. A., Redelmeier, D. A. (1993). When more pain is preferred to less: Adding a better end. Psychological Science, 4(6), 401-405.\n\nSeslendirme yapay zekâ ile üretilmiştir; bazı görseller de yapay zekâ üretimidir.\n\n#Shorts #MerakAtlası",
+    "tags": [
+      "zirve son kuralı",
+      "psikoloji",
+      "hafıza",
+      "Kahneman",
+      "Merak Atlası"
     ]
   }
 ]
