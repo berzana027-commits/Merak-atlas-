@@ -120,5 +120,47 @@
       "bilim",
       "Merak Atlası"
     ]
+  },
+  {
+    "id": "shorts-010",
+    "at": "2027-01-02T09:00:00+03:00",
+    "file": "shorts/short10.mp4",
+    "title": "Bir saniye aslında ne kadar? #Shorts",
+    "description": "Bir saniye, sezyum-133 atomuna dayalı bir tanımla belirlenir.\nSizce bir saniyede neler olabilir?\n\nKaynak:\n- BIPM, SI unit: second: https://bipm.org/en/si-base-units/second\n\nSeslendirme yapay zekâ ile üretilmiştir; bazı görseller de yapay zekâ üretimidir.\n\n#Shorts #MerakAtlası",
+    "tags": [
+      "saniye",
+      "atom saati",
+      "zaman",
+      "bilim",
+      "Merak Atlası"
+    ]
+  },
+  {
+    "id": "shorts-011",
+    "at": "2027-01-02T14:00:00+03:00",
+    "file": "shorts/short11.mp4",
+    "title": "Üst katta zaman daha hızlı akıyor #Shorts",
+    "description": "Yer çekimi güçlendikçe zaman yavaşlar. Fark günlük hayatta hissedilemeyecek kadar küçüktür.\nSiz kaçıncı katta yaşıyorsunuz?\n\nKaynak:\n- NIST (2010): https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal\n\nSeslendirme yapay zekâ ile üretilmiştir; bazı görseller de yapay zekâ üretimidir.\n\n#Shorts #MerakAtlası",
+    "tags": [
+      "zaman",
+      "görelilik",
+      "Einstein",
+      "atom saati",
+      "Merak Atlası"
+    ]
+  },
+  {
+    "id": "shorts-012",
+    "at": "2027-01-02T20:00:00+03:00",
+    "file": "shorts/short12.mp4",
+    "title": "Korkunca zaman gerçekten yavaşlar mı? #Shorts",
+    "description": "Küçük bir deney, korku anında algının ağır çekime geçtiğine dair kanıt bulmadı; anı sonradan daha uzun hissedilebiliyor.\nSiz böyle bir an yaşadınız mı?\n\nKaynak:\n- Stetson, C., Fiesta, M. P., Eagleman, D. M. (2007). Does time really slow down during a frightening event? PLoS ONE: https://pmc.ncbi.nlm.nih.gov/articles/PMC2110887\n\nSeslendirme yapay zekâ ile üretilmiştir; bazı görseller de yapay zekâ üretimidir.\n\n#Shorts #MerakAtlası",
+    "tags": [
+      "zaman algısı",
+      "psikoloji",
+      "beyin",
+      "korku",
+      "Merak Atlası"
+    ]
   }
 ]
