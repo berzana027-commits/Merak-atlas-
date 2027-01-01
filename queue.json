@@ -204,5 +204,26 @@
       "görelilik",
       "Merak Atlası"
     ]
+  },
+  {
+    "id": "long-002",
+    "at": "2027-01-03T20:00:00+03:00",
+    "file": "long/video-02.mp4",
+    "title": "Zamanda Yolculuk Mümkün mü? Fizik Neye İzin Veriyor",
+    "description": "Geleceğe hızlı yolculuk ölçülmüş bir olgu. Peki geçmişe dönebilir miyiz? Bu videoda neyin kanıtlandığını, neyin yalnızca kuramda durduğunu ayırıyoruz.\nSiz geçmişe mi giderdiniz, geleceğe mi?\n\nBölümler:\n0:00 Giriş\n0:36 Zaman esneyebilir mi?\n1:31 Işıktan bir saat\n2:16 Gökten gelen kanıt: müonlar\n3:09 Uçaktaki atom saatleri\n3:55 GPS ve görelilik\n4:43 İkizler paradoksu\n5:29 Yer çekimi ve zaman\n6:10 Bedeli ne?\n6:52 Peki geçmiş?\n7:39 Büyükbaba paradoksu\n8:25 Boş kalan parti ve özet\n\nKaynaklar:\n- Hafele-Keating deneyi (1972, Science): https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment\n- HyperPhysics, uçaklardaki atom saatleri: http://hyperphysics.gsu.edu/hbase/Relativ/airtim.html\n- Ashby, N., Relativity in the Global Positioning System: https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894\n- Zaman genleşmesi deneyleri (müonlar, Frisch ve Smith 1963): https://en.wikipedia.org/wiki/Experimental_testing_of_time_dilation\n- APS News, müonlar: https://aps.org/publications/apsnews/201412/muon.cfm\n- Sergey Krikalev ve zaman genleşmesi: https://universetoday.com/105650/cosmonaut-sergei-krikalev-the-worlds-most-prolific-time-traveler\n- Zaman makineleri ve kronoloji koruma: https://arxiv.org/pdf/gr-qc/0204022\n- Lobo, F., kapalı zaman eğrileri ve solucan delikleri: https://arxiv.org/pdf/0710.4474\n- Hawking'in zaman yolcusu partisi: https://en.wikipedia.org/wiki/Hawking%27s_time_traveller_party\n\nSeslendirme yapay zekâ ile üretilmiştir; bazı görseller de yapay zekâ üretimidir.\n\n#MerakAtlası #Bilim #ZamandaYolculuk",
+    "tags": [
+      "zamanda yolculuk",
+      "görelilik",
+      "Einstein",
+      "zaman genleşmesi",
+      "ikizler paradoksu",
+      "GPS",
+      "solucan deliği",
+      "kara delik",
+      "Hawking",
+      "bilim",
+      "uzay",
+      "Merak Atlası"
+    ]
   }
 ]
