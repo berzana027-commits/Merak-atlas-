@@ -162,5 +162,47 @@
       "korku",
       "Merak Atlası"
     ]
+  },
+  {
+    "id": "shorts-013",
+    "at": "2027-01-03T09:00:00+03:00",
+    "file": "shorts/short13.mp4",
+    "title": "İkizinizden daha genç kalabilir misiniz? #Shorts",
+    "description": "Işık hızına yakın bir yolculuktan dönen ikiz, Dünya'da kalandan daha az yaşlanır. Bu bir düşünce deneyi; zaman genleşmesinin kendisi ise atom saatleriyle ölçüldü.\nSiz bu yolculuğa çıkar mıydınız?\n\nKaynak:\n- Hafele, J. C., Keating, R. E. (1972), Science: https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment\n- http://hyperphysics.gsu.edu/hbase/Relativ/airtim.html\n\nSeslendirme yapay zekâ ile üretilmiştir; bazı görseller de yapay zekâ üretimidir.\n\n#Shorts #MerakAtlası",
+    "tags": [
+      "ikizler paradoksu",
+      "görelilik",
+      "Einstein",
+      "zaman",
+      "Merak Atlası"
+    ]
+  },
+  {
+    "id": "shorts-014",
+    "at": "2027-01-03T14:00:00+03:00",
+    "file": "shorts/short14.mp4",
+    "title": "Einstein olmasa haritanız yanılırdı #Shorts",
+    "description": "GPS uydularının saatleri, yerdekilere göre günde yaklaşık 38 mikrosaniye hızlı işler ve bu fark hesaba katılır.\nBunu biliyor muydunuz?\n\nKaynak:\n- Ashby, N., Relativity in the Global Positioning System: https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894\n\nSeslendirme yapay zekâ ile üretilmiştir; bazı görseller de yapay zekâ üretimidir.\n\n#Shorts #MerakAtlası",
+    "tags": [
+      "GPS",
+      "görelilik",
+      "Einstein",
+      "uydu",
+      "Merak Atlası"
+    ]
+  },
+  {
+    "id": "shorts-015",
+    "at": "2027-01-03T20:00:00+03:00",
+    "file": "shorts/short15.mp4",
+    "title": "Geleceğe yolculuk mümkün mü? #Shorts",
+    "description": "Yüksek hız ve güçlü yer çekimi, saatinizi başkalarına göre yavaşlatır. Geçmişe dönüş ise bambaşka bir soru.\nSiz hangi yıla gitmek isterdiniz?\n\nKaynak:\n- https://en.wikipedia.org/wiki/Experimental_testing_of_time_dilation\n- https://universetoday.com/105650/cosmonaut-sergei-krikalev-the-worlds-most-prolific-time-traveler\n\nSeslendirme yapay zekâ ile üretilmiştir; bazı görseller de yapay zekâ üretimidir.\n\n#Shorts #MerakAtlası",
+    "tags": [
+      "zaman yolculuğu",
+      "fizik",
+      "uzay",
+      "görelilik",
+      "Merak Atlası"
+    ]
   }
 ]
