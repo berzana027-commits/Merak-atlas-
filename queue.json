@@ -268,5 +268,27 @@
       "Taş Tepeler",
       "Merak Atlası"
     ]
+  },
+  {
+    "id": "long-003",
+    "at": "2027-01-04T20:00:00+03:00",
+    "file": "long/video-03.mp4",
+    "title": "Göbekli Tepe: Piramitlerden 7.000 Yıl Önce Bunu Kim Yaptı?",
+    "description": "Yazı, tekerlek ve metal yokken insanlar dev taş sütunlar dikti. Göbekli Tepe'de kazılar neyi gösterdi, neler hâlâ tartışmalı?\nSizce önce hangisi geldi: karın doyurmak mı, ortak inanç mı?\n\nBölümler:\n0:00 Giriş\n1:33 Toprağın altındakiler\n2:54 T sütunlar ne anlatıyor?\n4:22 Tarımdan önce mi?\n5:56 Değişen tablo\n7:17 Yalnız değil\n\nKaynaklar:\n- Alman Arkeoloji Enstitüsü (DAI), e-Forschungsberichte: https://publications.dainst.org/journals/efb/article/view/2596/7095\n- UNESCO Dünya Mirası belgesi: https://whc.unesco.org/document/168743\n- Heun ve ark. (1997), Karacadağ siyez buğdayı, Science: https://scilit.net/publications/653c03d2ce3bc329a78d76c5c632d49a\n- Göbekli Tepe genel bakış: https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe\n\nSeslendirme yapay zekâ ile üretilmiştir; görseller temsili çizimlerdir.\n\n#MerakAtlası #GöbekliTepe #Tarih",
+    "tags": [
+      "Göbekli Tepe",
+      "Karahan Tepe",
+      "Taş Tepeler",
+      "arkeoloji",
+      "tarih",
+      "Neolitik",
+      "Şanlıurfa",
+      "piramitler",
+      "ilk tapınak",
+      "gizem",
+      "bilim",
+      "Merak Atlası"
+    ],
+    "thumbnail": "long/video-03.jpg"
   }
 ]
