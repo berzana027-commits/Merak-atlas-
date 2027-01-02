@@ -38,5 +38,10 @@
   "shorts-009": {
     "videoId": "IFYyCeKql2k",
     "at": "2027-01-01T17:07:28+00:00"
+  },
+  "shorts-010": {
+    "videoId": null,
+    "at": "2027-01-02",
+    "not": "kanal sahibi elle yüklüyor, yükleme"
   }
 }
